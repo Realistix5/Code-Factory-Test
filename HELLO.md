@@ -1,1 +1,1 @@
-Hello from validation run.
+Goodbye from validation conflict test.
